@@ -11,4 +11,4 @@
 
 The original site is back up at **[99vc.com](https://www.99vc.com)**, restored from the 1998–2000 files, Flash menus and all.
 
-These days the name goes on whatever gets built next.
+These days, the 99¢ Value <s>Clan</s> Collective name goes on whatever gets built next.
